@@ -25,9 +25,6 @@ Ele seleciona, aleatoriamente, 45 questões do <a href="https://www.gov.br/inep/
 
 </details>
 
-<details>
-<summary>Table of contents</summary>
-
 ## Table of contents
 
 - [Prologue](#prologue)
@@ -48,8 +45,6 @@ Ele seleciona, aleatoriamente, 45 questões do <a href="https://www.gov.br/inep/
   - [Changing the data directory (`DATA_DIR`)](#changing-the-data-directory-data_dir)
   - [Filename convention](#filename-convention)
 - [License](#license)
-
-</details>
 
 ## Prologue
 
